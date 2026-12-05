@@ -191,34 +191,34 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
   <!-- 04. BULLET HELL -->
   <div class="card">
     <div class="card-header">
-      <span>04. ChargeBlaster.exe</span>
+      <span>04. Grid_Guardian.exe</span>
       <span class="open-link-disabled">embedded</span>
     </div>
     <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;en&quot;>
 <head>
 <meta charset=&quot;UTF-8&quot;>
-<title>ChargeBlaster — ChargePoint</title>
+<title>Grid Guardian — EV Defense Arcade</title>
 <style>
   :root {
     color-scheme: light;
-    --cp-orange:      #f86a1b;
-    --cp-dark-blue:   #0e5789;
-    --cp-mid-blue:    #50a0d9;
-    --cp-steel-blue:  #799cae;
-    --cp-light-blue:  #94d2e9;
-    --cp-yellow:      #fbb315;
-    --cp-green:       #6ba239;
-    --cp-red:         #c91f16;
-    --cp-dark:        #212121;
-    --cp-dark-gray:   #545454;
-    --cp-gray:        #797a7d;
-    --cp-light-gray:  #f2f2f2;
-    --cp-white:       #ffffff;
+    --arc-cyan:      #32e6d1;
+    --arc-deep:   #101426;
+    --arc-blue:    #6878ff;
+    --arc-steel:  #a6b2d8;
+    --arc-mint:  #c5fff5;
+    --arc-yellow:      #ffe16b;
+    --arc-green:       #8be28b;
+    --arc-pink:         #ff6685;
+    --arc-dark:        #101426;
+    --arc-slate:   #252b42;
+    --arc-muted:        #7b849f;
+    --arc-light:  #edf1ff;
+    --arc-white:       #ffffff;
   }
   * { margin:0; padding:0; box-sizing:border-box; }
   body {
-    background: var(--cp-dark-blue);
+    background: var(--arc-deep);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -234,7 +234,7 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
     position: fixed;
     top: 0; left: 0; right: 0;
     height: 5px;
-    background: var(--cp-orange);
+    background: var(--arc-cyan);
     z-index: 9999;
   }
 
@@ -262,9 +262,9 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
     border-radius: 2px;
     text-align: center;
     padding: 32px 40px 48px;
-    background: var(--cp-dark-blue);
+    background: var(--arc-deep);
     /* Orange left accent bar */
-    border-left: 6px solid var(--cp-orange);
+    border-left: 6px solid var(--arc-cyan);
   }
   .hidden { display: none !important; }
 
@@ -272,7 +272,7 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
   .cp-eyebrow {
     font-size: 10px;
     font-weight: 700;
-    color: var(--cp-orange);
+    color: var(--arc-cyan);
     letter-spacing: 3px;
     text-transform: uppercase;
     margin-bottom: 10px;
@@ -280,25 +280,25 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
   h1 {
     font-size: 48px;
     font-weight: 900;
-    color: var(--cp-white);
+    color: var(--arc-white);
     line-height: 1;
     margin-bottom: 6px;
     letter-spacing: 0;
     text-transform: none;
   }
-  h1 span { color: var(--cp-orange); }
+  h1 span { color: var(--arc-cyan); }
 
   .cp-tagline {
     font-size: 14px;
-    color: var(--cp-light-blue);
+    color: var(--arc-mint);
     margin-bottom: 28px;
     font-weight: 400;
   }
 
   /* Button — orange CTA */
   .btn {
-    background: var(--cp-orange);
-    color: var(--cp-white);
+    background: var(--arc-cyan);
+    color: var(--arc-white);
     border: none;
     padding: 13px 36px;
     border-radius: 2px;
@@ -319,15 +319,15 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
     margin-top: 22px;
     background: rgba(255,255,255,0.06);
     border: 1px solid rgba(255,255,255,0.12);
-    border-top: 3px solid var(--cp-orange);
+    border-top: 3px solid var(--arc-cyan);
     border-radius: 2px;
     padding: 12px 20px;
     font-size: 12px;
-    color: var(--cp-light-blue);
+    color: var(--arc-mint);
     line-height: 2;
     text-align: left;
   }
-  .cp-instructions strong { color: var(--cp-orange); }
+  .cp-instructions strong { color: var(--arc-cyan); }
 
   /* Upgrade cards row */
   .cp-upgrades {
@@ -340,27 +340,27 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
   .cp-upgrade-card {
     background: rgba(255,255,255,0.05);
     border: 1px solid rgba(255,255,255,0.1);
-    border-top: 3px solid var(--cp-orange);
+    border-top: 3px solid var(--arc-cyan);
     border-radius: 2px;
     padding: 8px 6px;
     font-size: 10px;
-    color: var(--cp-light-blue);
+    color: var(--arc-mint);
     text-align: center;
   }
-  .cp-upgrade-card .uc-name { font-weight: 700; color: var(--cp-white); font-size: 11px; }
+  .cp-upgrade-card .uc-name { font-weight: 700; color: var(--arc-white); font-size: 11px; }
 
   /* Game over */
   #goScreen h2 {
     font-size: 36px;
     font-weight: 900;
-    color: var(--cp-white);
+    color: var(--arc-white);
     margin-bottom: 4px;
     text-transform: none;
     letter-spacing: 0;
   }
   #goScreen .go-sub {
     font-size: 13px;
-    color: var(--cp-light-blue);
+    color: var(--arc-mint);
     margin-bottom: 20px;
   }
   .cp-stats-table {
@@ -373,19 +373,19 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
   .cp-stats-table td {
     padding: 7px 12px;
     border-bottom: 1px solid rgba(255,255,255,0.08);
-    color: var(--cp-light-blue);
+    color: var(--arc-mint);
   }
-  .cp-stats-table td:first-child { color: var(--cp-steel-blue); font-weight: 700; width: 55%; }
-  .cp-stats-table td strong { color: var(--cp-orange); font-size: 15px; }
+  .cp-stats-table td:first-child { color: var(--arc-steel); font-weight: 700; width: 55%; }
+  .cp-stats-table td strong { color: var(--arc-cyan); font-size: 15px; }
   .cp-stats-table tr:last-child td { border-bottom: none; }
 
   /* Wave tag */
   #waveTag {
     position: absolute;
     top: 12px; left: 50%; transform: translateX(-50%);
-    background: var(--cp-dark-blue);
-    border: 1px solid var(--cp-orange);
-    color: var(--cp-white);
+    background: var(--arc-deep);
+    border: 1px solid var(--arc-cyan);
+    color: var(--arc-white);
     font-size: 11px;
     font-weight: 700;
     font-family: 'Arial', sans-serif;
@@ -400,9 +400,9 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
   #pauseBtn {
     position: absolute;
     top: 10px; right: 10px;
-    background: var(--cp-dark-blue);
-    border: 1px solid var(--cp-orange);
-    color: var(--cp-white);
+    background: var(--arc-deep);
+    border: 1px solid var(--arc-cyan);
+    color: var(--arc-white);
     font-size: 11px;
     font-weight: 700;
     font-family: 'Arial', sans-serif;
@@ -414,7 +414,7 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
     transition: background .15s;
     z-index: 10;
   }
-  #pauseBtn:hover { background: var(--cp-orange); }
+  #pauseBtn:hover { background: var(--arc-cyan); }
 
   /* Pause overlay */
   #pauseScreen {
@@ -426,15 +426,15 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
     justify-content: center;
     border-radius: 2px;
     background: rgba(6,28,46,0.88);
-    border-left: 6px solid var(--cp-orange);
+    border-left: 6px solid var(--arc-cyan);
   }
   #pauseScreen h2 {
     font-size: 32px; font-weight: 900;
-    color: var(--cp-white); margin-bottom: 6px;
+    color: var(--arc-white); margin-bottom: 6px;
     text-transform: none; letter-spacing: 0;
   }
   #pauseScreen p {
-    font-size: 13px; color: var(--cp-light-blue); margin-bottom: 24px;
+    font-size: 13px; color: var(--arc-mint); margin-bottom: 24px;
   }
 
   /* Footer */
@@ -451,11 +451,11 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
     font-size: 9px;
     font-family: 'Arial', sans-serif;
   }
-  .cp-footer .brand { color: var(--cp-white); font-weight: 700; font-size: 10px; margin-right: 6px; }
+  .cp-footer .brand { color: var(--arc-white); font-weight: 700; font-size: 10px; margin-right: 6px; }
   .cp-footer .copy  { color: rgba(255,255,255,0.5); }
   .cp-footer .cp-score-footer {
     margin-left: auto;
-    color: var(--cp-orange);
+    color: var(--arc-cyan);
     font-weight: 700;
     font-size: 10px;
     letter-spacing: 1px;
@@ -479,7 +479,7 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
 
   <!-- Start Screen -->
   <div class=&quot;overlay&quot; id=&quot;startScreen&quot;>
-    <div class=&quot;cp-eyebrow&quot;>ChargePoint Presents</div>
+    <div class=&quot;cp-eyebrow&quot;>INDEPENDENT ARCADE GAME</div>
     <h1>CHARGE<span>BLASTER</span></h1>
     <p class=&quot;cp-tagline&quot;>EVs need juice. You've got the power.<br>Don't let them leave uncharged.</p>
     <button class=&quot;btn&quot; id=&quot;startBtn&quot;>Plug In &amp;amp; Play</button>
@@ -488,14 +488,14 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
       <strong>How to play:</strong><br>
       Move mouse to aim &amp;nbsp;·&amp;nbsp; Click / hold to fire charge bolts<br>
       Fill every EV's battery before it reaches you<br>
-      Survive waves to unlock bigger ChargePoint hardware
+      Survive waves to unlock new energy weapons
     </div>
 
     <div class=&quot;cp-upgrades&quot;>
-      <div class=&quot;cp-upgrade-card&quot;><div class=&quot;uc-name&quot;>Home Flex</div>Single bolt</div>
-      <div class=&quot;cp-upgrade-card&quot;><div class=&quot;uc-name&quot;>CT4000</div>Double shot</div>
-      <div class=&quot;cp-upgrade-card&quot;><div class=&quot;uc-name&quot;>Express+</div>Triple burst</div>
-      <div class=&quot;cp-upgrade-card&quot;><div class=&quot;uc-name&quot;>Fleet</div>5-way spread</div>
+      <div class=&quot;cp-upgrade-card&quot;><div class=&quot;uc-name&quot;>Pulse</div>Single bolt</div>
+      <div class=&quot;cp-upgrade-card&quot;><div class=&quot;uc-name&quot;>Arc</div>Double shot</div>
+      <div class=&quot;cp-upgrade-card&quot;><div class=&quot;uc-name&quot;>Nova</div>Triple burst</div>
+      <div class=&quot;cp-upgrade-card&quot;><div class=&quot;uc-name&quot;>Overdrive</div>5-way spread</div>
     </div>
   </div>
 
@@ -511,8 +511,8 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
 
 <!-- Footer -->
 <div class=&quot;cp-footer&quot;>
-  <span class=&quot;brand&quot;>ChargePoint</span>
-  <span class=&quot;copy&quot;>© 2026 ChargePoint, Inc. | ChargeBlaster — Educational Game</span>
+  <span class=&quot;brand&quot;>GRID</span>
+  <span class=&quot;copy&quot;>© 2026 Independent arcade project · Grid Guardian</span>
   <span class=&quot;cp-score-footer&quot; id=&quot;footerScore&quot;></span>
 </div>
 
@@ -521,20 +521,20 @@ const canvas = document.getElementById('c');
 const ctx = canvas.getContext('2d');
 const W = 720, H = 540;
 
-// ── Brand palette (mirrored in JS for canvas drawing) ────────────────────────
-const CP = {
-  orange:     '#f86a1b',
-  darkBlue:   '#0e5789',
-  midBlue:    '#50a0d9',
-  steelBlue:  '#799cae',
-  lightBlue:  '#94d2e9',
-  yellow:     '#fbb315',
-  green:      '#6ba239',
-  red:        '#c91f16',
-  dark:       '#212121',
-  darkGray:   '#545454',
-  gray:       '#797a7d',
-  lightGray:  '#f2f2f2',
+// ── Original arcade palette (mirrored in JS for canvas drawing) ────────────────────────
+const ARC = {
+  orange:     '#32e6d1',
+  darkBlue:   '#101426',
+  midBlue:    '#6878ff',
+  steelBlue:  '#a6b2d8',
+  lightBlue:  '#c5fff5',
+  yellow:     '#ffe16b',
+  green:      '#8be28b',
+  red:        '#ff6685',
+  dark:       '#101426',
+  darkGray:   '#252b42',
+  gray:       '#7b849f',
+  lightGray:  '#edf1ff',
   white:      '#ffffff',
 };
 
@@ -550,20 +550,20 @@ let shootCooldown = 0;
 let upgradeLevel = 0;
 let chargedCount = 0;
 
-// Upgrades use CP brand colors
+// Upgrade tiers use the arcade palette
 const UPGRADES = [
-  { name:'Home Flex', color: CP.green,    shotColor:'#a5d6a7', multi:1, spread:1 },
-  { name:'CT4000',    color: CP.midBlue,  shotColor:'#b3d9f0', multi:2, spread:2 },
-  { name:'Express+',  color: CP.orange,   shotColor:'#fbc89a', multi:3, spread:3 },
-  { name:'Fleet',     color: CP.yellow,   shotColor:'#fde494', multi:5, spread:5 },
+  { name:'Pulse', color: ARC.green,    shotColor:'#a5d6a7', multi:1, spread:1 },
+  { name:'Arc',    color: ARC.midBlue,  shotColor:'#b3d9f0', multi:2, spread:2 },
+  { name:'Nova',  color: ARC.orange,   shotColor:'#fbc89a', multi:3, spread:3 },
+  { name:'Overdrive',     color: ARC.yellow,   shotColor:'#fde494', multi:5, spread:5 },
 ];
 
 const EV_MODELS = [
-  { name:'Tesla Model 3',    emoji:'🚗', maxHp:3, speed:1.1, color: CP.midBlue,  reward:20 },
-  { name:'Chevy Bolt',       emoji:'🚙', maxHp:2, speed:1.4, color: CP.green,    reward:15 },
-  { name:'F-150 Lightning',  emoji:'🛻', maxHp:5, speed:0.7, color: CP.steelBlue,reward:35 },
-  { name:'Rivian R1T',       emoji:'🚐', maxHp:7, speed:0.5, color: CP.orange,   reward:50 },
-  { name:'Nissan Leaf',      emoji:'🚕', maxHp:1, speed:1.8, color: CP.yellow,   reward:10 },
+  { name:'Tesla Model 3',    emoji:'🚗', maxHp:3, speed:1.1, color: ARC.midBlue,  reward:20 },
+  { name:'Chevy Bolt',       emoji:'🚙', maxHp:2, speed:1.4, color: ARC.green,    reward:15 },
+  { name:'F-150 Lightning',  emoji:'🛻', maxHp:5, speed:0.7, color: ARC.steelBlue,reward:35 },
+  { name:'Rivian R1T',       emoji:'🚐', maxHp:7, speed:0.5, color: ARC.orange,   reward:50 },
+  { name:'Nissan Leaf',      emoji:'🚕', maxHp:1, speed:1.8, color: ARC.yellow,   reward:10 },
 ];
 
 const STATION = { x: 80, y: H/2, w: 50, h: 84 };
@@ -733,7 +733,7 @@ function drawBg() {
   }
 
   // Orange left accent bar (5px) matching CP title slide style
-  ctx.fillStyle = CP.orange;
+  ctx.fillStyle = ARC.orange;
   ctx.fillRect(0, 0, 4, H);
 }
 
@@ -755,7 +755,7 @@ function drawStation() {
   ctx.beginPath(); ctx.roundRect(sx, sy, STATION.w, STATION.h, 2); ctx.fill();
 
   // Border-top orange (card accent)
-  ctx.fillStyle = CP.orange;
+  ctx.fillStyle = ARC.orange;
   ctx.fillRect(sx, sy, STATION.w, 3);
 
   // Left color stripe (upgrade color)
@@ -766,13 +766,13 @@ function drawStation() {
   ctx.fillStyle = '#051015';
   ctx.fillRect(sx+8, sy+10, STATION.w-12, 28);
 
-  // Screen text — &quot;ChargePoint&quot; in orange, product name in white
+  // Screen text — &quot;GRID&quot; in orange, product name in white
   ctx.font = 'bold 7px Arial';
   ctx.textAlign = 'center';
-  ctx.fillStyle = CP.orange;
-  ctx.fillText('ChargePoint', STATION.x+2, sy+21);
+  ctx.fillStyle = ARC.orange;
+  ctx.fillText('GRID', STATION.x+2, sy+21);
   ctx.font = '6px Arial';
-  ctx.fillStyle = CP.lightBlue;
+  ctx.fillStyle = ARC.lightBlue;
   ctx.fillText(up.name, STATION.x+2, sy+31);
 
   // Plug
@@ -815,7 +815,7 @@ function drawEV(ev) {
   // Glow when nearly full
   if (pct > 0.5) {
     ctx.shadowBlur = 14 * pct;
-    ctx.shadowColor = CP.orange;
+    ctx.shadowColor = ARC.orange;
   }
 
   // Roof
@@ -834,7 +834,7 @@ function drawEV(ev) {
   const bw = ev.w+10, bx = ev.x-bw/2, by = ev.y-ev.h/2-15;
   ctx.fillStyle = 'rgba(0,0,0,0.55)';
   ctx.fillRect(bx, by, bw, 9);
-  ctx.fillStyle = pct < 0.4 ? CP.red : pct < 0.7 ? CP.yellow : CP.green;
+  ctx.fillStyle = pct < 0.4 ? ARC.red : pct < 0.7 ? ARC.yellow : ARC.green;
   ctx.fillRect(bx, by, bw*pct, 9);
   ctx.strokeStyle = 'rgba(255,255,255,0.15)';
   ctx.lineWidth = 1;
@@ -877,7 +877,7 @@ function drawParticles() {
 function drawSparks() {
   for (const s of sparks) {
     ctx.globalAlpha = s.life / 32;
-    ctx.strokeStyle = CP.yellow;
+    ctx.strokeStyle = ARC.yellow;
     ctx.lineWidth = 1.5;
     ctx.beginPath();
     ctx.moveTo(s.x, s.y);
@@ -895,13 +895,13 @@ function drawHUD() {
   ctx.fillStyle = 'rgba(6,28,46,0.85)';
   ctx.fillRect(0, 0, W, 34);
   // Orange underline on top bar
-  ctx.fillStyle = CP.orange;
+  ctx.fillStyle = ARC.orange;
   ctx.fillRect(0, 34, W, 2);
 
   // Lives (orange bolts)
   ctx.textAlign = 'left';
   ctx.font = 'bold 13px Arial';
-  ctx.fillStyle = CP.lightBlue;
+  ctx.fillStyle = ARC.lightBlue;
   ctx.fillText('LIVES', 14, 22);
   ctx.font = '14px serif';
   for (let i = 0; i < 3; i++) {
@@ -916,10 +916,10 @@ function drawHUD() {
 
   // Score — right aligned, orange value
   ctx.textAlign = 'right';
-  ctx.fillStyle = CP.steelBlue;
+  ctx.fillStyle = ARC.steelBlue;
   ctx.font = 'bold 11px Arial';
   ctx.fillText('SCORE', W - 80, 22);
-  ctx.fillStyle = CP.orange;
+  ctx.fillStyle = ARC.orange;
   ctx.font = 'bold 14px Arial';
   ctx.fillText(score, W - 14, 22);
 
@@ -931,13 +931,13 @@ function drawHUD() {
   ctx.fillRect(0, H-26, W, 26);
 
   // Charged counter (green, like CP green = positive/success)
-  ctx.fillStyle = CP.green;
+  ctx.fillStyle = ARC.green;
   ctx.font = 'bold 11px Arial';
   ctx.textAlign = 'left';
   ctx.fillText(`✅ ${chargedCount} EVs Charged`, 14, H-10);
 
   // Wave
-  ctx.fillStyle = CP.steelBlue;
+  ctx.fillStyle = ARC.steelBlue;
   ctx.textAlign = 'right';
   ctx.fillText(`Wave ${wave}`, W-14, H-10);
 
@@ -945,14 +945,14 @@ function drawHUD() {
   if (waveLabelTimer > 0) {
     ctx.globalAlpha = Math.min(1, waveLabelTimer / 30);
     ctx.shadowBlur = 24;
-    ctx.shadowColor = CP.orange;
-    ctx.fillStyle = CP.white;
+    ctx.shadowColor = ARC.orange;
+    ctx.fillStyle = ARC.white;
     ctx.font = 'bold 34px Arial';
     ctx.textAlign = 'center';
     ctx.fillText(waveLabel, W/2, H/2 - 70);
     // Orange rule under wave label (h2::after style)
     ctx.shadowBlur = 0;
-    ctx.fillStyle = CP.orange;
+    ctx.fillStyle = ARC.orange;
     ctx.fillRect(W/2 - 40, H/2 - 60, 80, 3);
     ctx.globalAlpha = 1;
   }
@@ -1007,7 +1007,7 @@ function update() {
           chargedCount++;
           score += ev.model.reward * wave;
           screenShake(4);
-          spawnParticles(ev.x, ev.y, CP.orange, 22, 5);
+          spawnParticles(ev.x, ev.y, ARC.orange, 22, 5);
           ev.exitTimer = 60;
         }
         break;
@@ -1033,7 +1033,7 @@ function update() {
     if (ev.x < STATION.x + STATION.w/2 + 10) {
       lives--;
       screenShake(10);
-      spawnParticles(ev.x, ev.y, CP.red, 20, 6);
+      spawnParticles(ev.x, ev.y, ARC.red, 20, 6);
       evs.splice(i,1);
       if (lives <= 0) { gameOver(); return; }
     }
@@ -1093,7 +1093,7 @@ function loop() {
   ctx.strokeStyle='rgba(121,156,174,0.08)'; ctx.lineWidth=1;
   for(let x=0;x<W;x+=50){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke();}
   for(let y=0;y<H;y+=50){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();}
-  ctx.fillStyle='#f86a1b'; ctx.fillRect(0,0,4,H);
+  ctx.fillStyle='#32e6d1'; ctx.fillRect(0,0,4,H);
 })();
 </script>
 </body>
@@ -1117,17 +1117,17 @@ function loop() {
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --cp-orange:#f86a1b;--cp-blue:#0e5789;--cp-dark:#111114;
+  --arc-cyan:#32e6d1;--cp-blue:#101426;--arc-dark:#111114;
   --panel:#15151a;--border:#222228;--text:#e8e8f0;--muted:#6b6b7e;
 }
-html,body{height:100vh;overflow:hidden;background:var(--cp-dark);
+html,body{height:100vh;overflow:hidden;background:var(--arc-dark);
   font-family:'Arial',Helvetica,sans-serif;color:var(--text);}
 
 /* TOP BAR */
 #topbar{height:44px;background:#0a0f1e;display:flex;align-items:center;
-  padding:0 18px;gap:10px;border-bottom:3px solid var(--cp-orange);
+  padding:0 18px;gap:10px;border-bottom:3px solid var(--arc-cyan);
   position:relative;z-index:30;flex-shrink:0;white-space:nowrap;overflow:hidden;}
-.tb-brand{color:var(--cp-orange);font-weight:700;font-size:14px;letter-spacing:-0.01em;}
+.tb-brand{color:var(--arc-cyan);font-weight:700;font-size:14px;letter-spacing:-0.01em;}
 .tb-sep{color:#333;}
 .tb-pn{color:#666;font-size:11px;font-family:monospace;}
 .tb-name{color:#ccc;font-size:12px;font-weight:600;}
@@ -1166,7 +1166,7 @@ canvas{display:block;width:100%!important;height:100%!important;}
   font-size:10px;padding:5px 12px;border-radius:2px;cursor:pointer;
   font-family:'Arial',sans-serif;backdrop-filter:blur(4px);transition:all .12s;}
 .cb:hover{background:rgba(248,106,27,.15);border-color:rgba(248,106,27,.5);color:#fff;}
-.cb.active{background:rgba(248,106,27,.2);border-color:var(--cp-orange);color:var(--cp-orange);}
+.cb.active{background:rgba(248,106,27,.2);border-color:var(--arc-cyan);color:var(--arc-cyan);}
 
 /* EXPLODE WRAP */
 #explode-wrap{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);
@@ -1174,7 +1174,7 @@ canvas{display:block;width:100%!important;height:100%!important;}
   background:rgba(10,10,20,.8);border:1px solid var(--border);
   padding:6px 16px;border-radius:20px;backdrop-filter:blur(6px);}
 #explode-wrap label{font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;}
-#explode-slider{width:120px;accent-color:var(--cp-orange);cursor:pointer;}
+#explode-slider{width:120px;accent-color:var(--arc-cyan);cursor:pointer;}
 #explode-val{font-size:9px;color:var(--muted);width:26px;text-align:right;font-family:monospace;}
 
 /* SECTION LABELS (3D callout lines rendered in 2D overlay) */
@@ -1184,7 +1184,7 @@ canvas{display:block;width:100%!important;height:100%!important;}
 #detail-panel{width:280px;background:var(--panel);border-left:1px solid var(--border);
   display:flex;flex-direction:column;overflow:hidden;flex-shrink:0;}
 #dp-top{padding:14px 14px 10px;border-bottom:1px solid var(--border);}
-#dp-pn{font-size:9px;color:var(--cp-orange);font-family:monospace;letter-spacing:.06em;margin-bottom:3px;}
+#dp-pn{font-size:9px;color:var(--arc-cyan);font-family:monospace;letter-spacing:.06em;margin-bottom:3px;}
 #dp-name{font-size:13px;font-weight:700;color:#fff;line-height:1.25;margin-bottom:6px;}
 #dp-desc{font-size:10.5px;color:rgba(255,255,255,.65);line-height:1.6;}
 #dp-meta{display:grid;grid-template-columns:1fr 1fr;gap:6px;
@@ -1208,7 +1208,7 @@ canvas{display:block;width:100%!important;height:100%!important;}
 /* TOOLTIP */
 #tooltip{position:absolute;pointer-events:none;z-index:20;display:none;
   background:rgba(10,10,20,.9);border:1px solid rgba(248,106,27,.5);
-  border-left:3px solid var(--cp-orange);padding:5px 10px;border-radius:2px;
+  border-left:3px solid var(--arc-cyan);padding:5px 10px;border-radius:2px;
   font-size:10px;color:#fff;backdrop-filter:blur(4px);white-space:nowrap;}
 </style>
 </head>
@@ -2342,27 +2342,27 @@ window.addEventListener('resize', () => {
 
 
 <script>
-// ── ChargeBlaster Game ──
+// ── Grid Guardian Game ──
 (function(){
 
 const canvas = document.getElementById('c');
 const ctx = canvas.getContext('2d');
 const W = 720, H = 540;
 
-// ── Brand palette (mirrored in JS for canvas drawing) ────────────────────────
-const CP = {
-  orange:     '#f86a1b',
-  darkBlue:   '#0e5789',
-  midBlue:    '#50a0d9',
-  steelBlue:  '#799cae',
-  lightBlue:  '#94d2e9',
-  yellow:     '#fbb315',
-  green:      '#6ba239',
-  red:        '#c91f16',
-  dark:       '#212121',
-  darkGray:   '#545454',
-  gray:       '#797a7d',
-  lightGray:  '#f2f2f2',
+// ── Original arcade palette (mirrored in JS for canvas drawing) ────────────────────────
+const ARC = {
+  orange:     '#32e6d1',
+  darkBlue:   '#101426',
+  midBlue:    '#6878ff',
+  steelBlue:  '#a6b2d8',
+  lightBlue:  '#c5fff5',
+  yellow:     '#ffe16b',
+  green:      '#8be28b',
+  red:        '#ff6685',
+  dark:       '#101426',
+  darkGray:   '#252b42',
+  gray:       '#7b849f',
+  lightGray:  '#edf1ff',
   white:      '#ffffff',
 };
 
@@ -2378,20 +2378,20 @@ let shootCooldown = 0;
 let upgradeLevel = 0;
 let chargedCount = 0;
 
-// Upgrades use CP brand colors
+// Upgrade tiers use the arcade palette
 const UPGRADES = [
-  { name:'Home Flex', color: CP.green,    shotColor:'#a5d6a7', multi:1, spread:1 },
-  { name:'CT4000',    color: CP.midBlue,  shotColor:'#b3d9f0', multi:2, spread:2 },
-  { name:'Express+',  color: CP.orange,   shotColor:'#fbc89a', multi:3, spread:3 },
-  { name:'Fleet',     color: CP.yellow,   shotColor:'#fde494', multi:5, spread:5 },
+  { name:'Pulse', color: ARC.green,    shotColor:'#a5d6a7', multi:1, spread:1 },
+  { name:'Arc',    color: ARC.midBlue,  shotColor:'#b3d9f0', multi:2, spread:2 },
+  { name:'Nova',  color: ARC.orange,   shotColor:'#fbc89a', multi:3, spread:3 },
+  { name:'Overdrive',     color: ARC.yellow,   shotColor:'#fde494', multi:5, spread:5 },
 ];
 
 const EV_MODELS = [
-  { name:'Tesla Model 3',    emoji:'🚗', maxHp:3, speed:1.1, color: CP.midBlue,  reward:20 },
-  { name:'Chevy Bolt',       emoji:'🚙', maxHp:2, speed:1.4, color: CP.green,    reward:15 },
-  { name:'F-150 Lightning',  emoji:'🛻', maxHp:5, speed:0.7, color: CP.steelBlue,reward:35 },
-  { name:'Rivian R1T',       emoji:'🚐', maxHp:7, speed:0.5, color: CP.orange,   reward:50 },
-  { name:'Nissan Leaf',      emoji:'🚕', maxHp:1, speed:1.8, color: CP.yellow,   reward:10 },
+  { name:'Tesla Model 3',    emoji:'🚗', maxHp:3, speed:1.1, color: ARC.midBlue,  reward:20 },
+  { name:'Chevy Bolt',       emoji:'🚙', maxHp:2, speed:1.4, color: ARC.green,    reward:15 },
+  { name:'F-150 Lightning',  emoji:'🛻', maxHp:5, speed:0.7, color: ARC.steelBlue,reward:35 },
+  { name:'Rivian R1T',       emoji:'🚐', maxHp:7, speed:0.5, color: ARC.orange,   reward:50 },
+  { name:'Nissan Leaf',      emoji:'🚕', maxHp:1, speed:1.8, color: ARC.yellow,   reward:10 },
 ];
 
 const STATION = { x: 80, y: H/2, w: 50, h: 84 };
@@ -2561,7 +2561,7 @@ function drawBg() {
   }
 
   // Orange left accent bar (5px) matching CP title slide style
-  ctx.fillStyle = CP.orange;
+  ctx.fillStyle = ARC.orange;
   ctx.fillRect(0, 0, 4, H);
 }
 
@@ -2583,7 +2583,7 @@ function drawStation() {
   ctx.beginPath(); ctx.roundRect(sx, sy, STATION.w, STATION.h, 2); ctx.fill();
 
   // Border-top orange (card accent)
-  ctx.fillStyle = CP.orange;
+  ctx.fillStyle = ARC.orange;
   ctx.fillRect(sx, sy, STATION.w, 3);
 
   // Left color stripe (upgrade color)
@@ -2594,13 +2594,13 @@ function drawStation() {
   ctx.fillStyle = '#051015';
   ctx.fillRect(sx+8, sy+10, STATION.w-12, 28);
 
-  // Screen text — "ChargePoint" in orange, product name in white
+  // Screen text — "GRID" in orange, product name in white
   ctx.font = 'bold 7px Arial';
   ctx.textAlign = 'center';
-  ctx.fillStyle = CP.orange;
-  ctx.fillText('ChargePoint', STATION.x+2, sy+21);
+  ctx.fillStyle = ARC.orange;
+  ctx.fillText('GRID', STATION.x+2, sy+21);
   ctx.font = '6px Arial';
-  ctx.fillStyle = CP.lightBlue;
+  ctx.fillStyle = ARC.lightBlue;
   ctx.fillText(up.name, STATION.x+2, sy+31);
 
   // Plug
@@ -2643,7 +2643,7 @@ function drawEV(ev) {
   // Glow when nearly full
   if (pct > 0.5) {
     ctx.shadowBlur = 14 * pct;
-    ctx.shadowColor = CP.orange;
+    ctx.shadowColor = ARC.orange;
   }
 
   // Roof
@@ -2662,7 +2662,7 @@ function drawEV(ev) {
   const bw = ev.w+10, bx = ev.x-bw/2, by = ev.y-ev.h/2-15;
   ctx.fillStyle = 'rgba(0,0,0,0.55)';
   ctx.fillRect(bx, by, bw, 9);
-  ctx.fillStyle = pct < 0.4 ? CP.red : pct < 0.7 ? CP.yellow : CP.green;
+  ctx.fillStyle = pct < 0.4 ? ARC.red : pct < 0.7 ? ARC.yellow : ARC.green;
   ctx.fillRect(bx, by, bw*pct, 9);
   ctx.strokeStyle = 'rgba(255,255,255,0.15)';
   ctx.lineWidth = 1;
@@ -2705,7 +2705,7 @@ function drawParticles() {
 function drawSparks() {
   for (const s of sparks) {
     ctx.globalAlpha = s.life / 32;
-    ctx.strokeStyle = CP.yellow;
+    ctx.strokeStyle = ARC.yellow;
     ctx.lineWidth = 1.5;
     ctx.beginPath();
     ctx.moveTo(s.x, s.y);
@@ -2723,13 +2723,13 @@ function drawHUD() {
   ctx.fillStyle = 'rgba(6,28,46,0.85)';
   ctx.fillRect(0, 0, W, 34);
   // Orange underline on top bar
-  ctx.fillStyle = CP.orange;
+  ctx.fillStyle = ARC.orange;
   ctx.fillRect(0, 34, W, 2);
 
   // Lives (orange bolts)
   ctx.textAlign = 'left';
   ctx.font = 'bold 13px Arial';
-  ctx.fillStyle = CP.lightBlue;
+  ctx.fillStyle = ARC.lightBlue;
   ctx.fillText('LIVES', 14, 22);
   ctx.font = '14px serif';
   for (let i = 0; i < 3; i++) {
@@ -2744,10 +2744,10 @@ function drawHUD() {
 
   // Score — right aligned, orange value
   ctx.textAlign = 'right';
-  ctx.fillStyle = CP.steelBlue;
+  ctx.fillStyle = ARC.steelBlue;
   ctx.font = 'bold 11px Arial';
   ctx.fillText('SCORE', W - 80, 22);
-  ctx.fillStyle = CP.orange;
+  ctx.fillStyle = ARC.orange;
   ctx.font = 'bold 14px Arial';
   ctx.fillText(score, W - 14, 22);
 
@@ -2759,13 +2759,13 @@ function drawHUD() {
   ctx.fillRect(0, H-26, W, 26);
 
   // Charged counter (green, like CP green = positive/success)
-  ctx.fillStyle = CP.green;
+  ctx.fillStyle = ARC.green;
   ctx.font = 'bold 11px Arial';
   ctx.textAlign = 'left';
   ctx.fillText(`✅ ${chargedCount} EVs Charged`, 14, H-10);
 
   // Wave
-  ctx.fillStyle = CP.steelBlue;
+  ctx.fillStyle = ARC.steelBlue;
   ctx.textAlign = 'right';
   ctx.fillText(`Wave ${wave}`, W-14, H-10);
 
@@ -2773,14 +2773,14 @@ function drawHUD() {
   if (waveLabelTimer > 0) {
     ctx.globalAlpha = Math.min(1, waveLabelTimer / 30);
     ctx.shadowBlur = 24;
-    ctx.shadowColor = CP.orange;
-    ctx.fillStyle = CP.white;
+    ctx.shadowColor = ARC.orange;
+    ctx.fillStyle = ARC.white;
     ctx.font = 'bold 34px Arial';
     ctx.textAlign = 'center';
     ctx.fillText(waveLabel, W/2, H/2 - 70);
     // Orange rule under wave label (h2::after style)
     ctx.shadowBlur = 0;
-    ctx.fillStyle = CP.orange;
+    ctx.fillStyle = ARC.orange;
     ctx.fillRect(W/2 - 40, H/2 - 60, 80, 3);
     ctx.globalAlpha = 1;
   }
@@ -2835,7 +2835,7 @@ function update() {
           chargedCount++;
           score += ev.model.reward * wave;
           screenShake(4);
-          spawnParticles(ev.x, ev.y, CP.orange, 22, 5);
+          spawnParticles(ev.x, ev.y, ARC.orange, 22, 5);
           ev.exitTimer = 60;
         }
         break;
@@ -2861,7 +2861,7 @@ function update() {
     if (ev.x < STATION.x + STATION.w/2 + 10) {
       lives--;
       screenShake(10);
-      spawnParticles(ev.x, ev.y, CP.red, 20, 6);
+      spawnParticles(ev.x, ev.y, ARC.red, 20, 6);
       evs.splice(i,1);
       if (lives <= 0) { gameOver(); return; }
     }
@@ -2921,7 +2921,7 @@ function loop() {
   ctx.strokeStyle='rgba(121,156,174,0.08)'; ctx.lineWidth=1;
   for(let x=0;x<W;x+=50){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke();}
   for(let y=0;y<H;y+=50){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();}
-  ctx.fillStyle='#f86a1b'; ctx.fillRect(0,0,4,H);
+  ctx.fillStyle='#32e6d1'; ctx.fillRect(0,0,4,H);
 })();
 
 })();
