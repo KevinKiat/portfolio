@@ -201,7 +201,7 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
 <title>Grid Guardian — EV Defense Arcade</title>
 <style>
   :root {
-    color-scheme: light;
+    color-scheme: dark;
     --arc-cyan:      #32e6d1;
     --arc-deep:   #101426;
     --arc-blue:    #6878ff;
@@ -472,8 +472,8 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
   <!-- Pause Screen -->
   <div class=&quot;hidden&quot; id=&quot;pauseScreen&quot;>
     <div class=&quot;cp-eyebrow&quot;>Paused</div>
-    <h2>Charging Suspended</h2>
-    <p>EVs are waiting — get back out there.</p>
+    <h2>Systems Paused</h2>
+    <p>The grid is waiting — get back out there.</p>
     <button class=&quot;btn&quot; id=&quot;resumeBtn&quot;>Resume</button>
   </div>
 
@@ -481,13 +481,13 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
   <div class=&quot;overlay&quot; id=&quot;startScreen&quot;>
     <div class=&quot;cp-eyebrow&quot;>INDEPENDENT ARCADE GAME</div>
     <h1>CHARGE<span>BLASTER</span></h1>
-    <p class=&quot;cp-tagline&quot;>EVs need juice. You've got the power.<br>Don't let them leave uncharged.</p>
-    <button class=&quot;btn&quot; id=&quot;startBtn&quot;>Plug In &amp;amp; Play</button>
+    <p class=&quot;cp-tagline&quot;>The grid is under attack. Keep the current flowing.<br>Don't let the swarm reach your core.</p>
+    <button class=&quot;btn&quot; id=&quot;startBtn&quot;>Start Run</button>
 
     <div class=&quot;cp-instructions&quot;>
       <strong>How to play:</strong><br>
       Move mouse to aim &amp;nbsp;·&amp;nbsp; Click / hold to fire charge bolts<br>
-      Fill every EV's battery before it reaches you<br>
+      Charge each incoming vehicle before it reaches your core<br>
       Survive waves to unlock new energy weapons
     </div>
 
@@ -502,8 +502,8 @@ h1 { font-size: 1.4rem; font-weight: 300; letter-spacing: 0.4rem; text-transform
   <!-- Game Over Screen -->
   <div class=&quot;overlay hidden&quot; id=&quot;goScreen&quot;>
     <div class=&quot;cp-eyebrow&quot;>Session ended</div>
-    <h2>Battery Depleted</h2>
-    <p class=&quot;go-sub&quot;>Too many uncharged EVs reached the station.</p>
+    <h2>Core Offline</h2>
+    <p class=&quot;go-sub&quot;>Too many rogue vehicles breached the grid core.</p>
     <table class=&quot;cp-stats-table&quot; id=&quot;goStats&quot;></table>
     <button class=&quot;btn&quot; id=&quot;restartBtn&quot;>Try Again</button>
   </div>
@@ -559,11 +559,11 @@ const UPGRADES = [
 ];
 
 const EV_MODELS = [
-  { name:'Tesla Model 3',    emoji:'🚗', maxHp:3, speed:1.1, color: ARC.midBlue,  reward:20 },
-  { name:'Chevy Bolt',       emoji:'🚙', maxHp:2, speed:1.4, color: ARC.green,    reward:15 },
-  { name:'F-150 Lightning',  emoji:'🛻', maxHp:5, speed:0.7, color: ARC.steelBlue,reward:35 },
-  { name:'Rivian R1T',       emoji:'🚐', maxHp:7, speed:0.5, color: ARC.orange,   reward:50 },
-  { name:'Nissan Leaf',      emoji:'🚕', maxHp:1, speed:1.8, color: ARC.yellow,   reward:10 },
+  { name:'Comet Coupe',    emoji:'🚗', maxHp:3, speed:1.1, color: ARC.midBlue,  reward:20 },
+  { name:'Pulse Compact',       emoji:'🚙', maxHp:2, speed:1.4, color: ARC.green,    reward:15 },
+  { name:'Atlas Pickup',  emoji:'🛻', maxHp:5, speed:0.7, color: ARC.steelBlue,reward:35 },
+  { name:'Drift Van',       emoji:'🚐', maxHp:7, speed:0.5, color: ARC.orange,   reward:50 },
+  { name:'Spark Hatch',      emoji:'🚕', maxHp:1, speed:1.8, color: ARC.yellow,   reward:10 },
 ];
 
 const STATION = { x: 80, y: H/2, w: 50, h: 84 };
